@@ -1,4 +1,3 @@
-# Sourceful Meeting  12.12.17
 Tom S., Tim M., Sara S., Greg C., Brooke F.G.
 
 **“The perfect is the enemy of the good.”**
