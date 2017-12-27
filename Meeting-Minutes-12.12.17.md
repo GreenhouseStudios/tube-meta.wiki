@@ -63,7 +63,7 @@ CLIENT REQUEST > VENDOR ACCEPT > CLIENT APPROVE > VENDOR ACCESS > CLIENT RECEIVE
 *	Client downloads photographs to their local device
 *	Photos disappear from app
 
-##Pricing
+## Pricing
 
 **Pricing Timeline**
 *	Small charge incurred for the client requesting anything at all
@@ -83,7 +83,7 @@ CLIENT REQUEST > VENDOR ACCEPT > CLIENT APPROVE > VENDOR ACCESS > CLIENT RECEIVE
 * *	Which archives have restrictions
 
 
-##Additional Notes:
+## Additional Notes:
 **Audience**: Vendors: Grad students who need money. Clients: Serious Researchers. What about grads who don’t have money? 
 
 **Payment**: Payment held in between request and fulfillment.
