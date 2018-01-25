@@ -1,0 +1,1 @@
+**Possibility of putting price range or previous requests of other users on display before someone signs up for the app, so they can see what they can expect to pay before signing up.**
